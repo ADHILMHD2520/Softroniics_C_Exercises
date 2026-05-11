@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="../main-page/main-page.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            width: 100%;
+            height: 50px;
+            padding-top: 30px;
+            padding-bottom: 30px;
+            justify-content: space-between;
+            background-color: white;
+            box-shadow: 10px 10px lightgray;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            width: 80%;
+            height: 60px;
+        }
+
+        .abo {
+            display: flex;
+            gap: 60px;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .navbar h1 {
+            color: rgb(3, 3, 78);
+        }
+
+        .search {
+            display: flex;
+            width: 309px;
+            height: 60px;
+            position: relative;
+        }
+
+        .search input {
+            width: 200px;
+            height: 20px;
+            padding-right: 20px;
+            padding-left: 20px;
+            border: none;
+            border-radius: 263px;
+        }
+
+        .a {
+            position: absolute;
+            left: 1px;
+        }
+
+        .bi-cart,
+        .bi-bell,
+        .bi-person {
+            font-size: 30px;
+            border: none;
+        }
+
+
+        .container {
+            display: flex;
+            gap: 25px;
+            padding: 30px 40px;
+        }
+
+        .left-payment {
+            flex: 2;
+        }
+
+        .product-card,
+        .card,
+        .address-box {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .product-card {
+            display: flex;
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            gap: 20px;
+            align-items: center;
+
+        }
+
+        .qty {
+            margin: 10px;
+        }
+
+
+        .qty button {
+            width: auto;
+            padding: 6px 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            background: white;
+        }
+
+        .product-card img {
+            width: 140px;
+
+        }
+
+        .product-details h3 {
+            margin-bottom: 5px;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .rating {
+            color: #2e7d32;
+            font-size: 14px;
+        }
+
+        .size {
+            margin-left: 10px;
+            background: #e3f2fd;
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+
+        .old {
+            text-decoration: line-through;
+            color: gray;
+            font-size: 14px;
+        }
+
+        .off {
+            color: green;
+            font-size: 14px;
+        }
+
+        .delivery {
+            font-size: 13px;
+        }
+
+        .return {
+            color: green;
+            font-size: 13px;
+        }
+
+        .section-title {
+            margin: 20px 0 10px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .tabs button {
+            background: #e5e7eb;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-weight: 500;
+        }
+
+        .tabs .active {
+            background: #0d3b66;
+            color: white;
+        }
+
+        .address-box {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #0d3b66;
+        }
+
+        .right-payment {
+            flex: 1;
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin: 10px 0;
+        }
+
+        .total {
+            font-weight: bold;
+        }
+
+        .green {
+            color: green;
+        }
+
+        hr {
+            margin: 10px 0;
+        }
+
+        .card label {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+
+        .pay-btn {
+            width: 100%;
+            padding: 14px;
+            background: rgba(0, 53, 75, 1);
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            margin-top: 15px;
+            color: white;
+        }
+
+        .pay-btn:hover {
+            background: #082a4a;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+        }
+
+        .row small {
+            text-decoration: line-through;
+            color: gray;
+            margin-left: 5px;
+        }
+
+        .payment-option img {
+            width: 28px;
+            height: 28px;
+            object-fit: contain;
+        }
+
+        .payment-option {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 12px 10px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+
+        .payment-option span {
+            flex: 1;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <div class="navbar">
+        <h1>
+            Fragranzia
+        </h1>
+        <nav>
+            <ul class="abo">
+                <li>
+                    <a href="#">Home </a>
+                </li>
+                <li>
+                    <a href="#">Products</a>
+                </li>
+                <li>
+                    <a href="#">Gifting </a>
+                </li>
+                <li>
+                    <a href="#">About</a>
+                </li>
+                <li class="search">
+                    <i class="bi bi-search a"></i><input type="search" placeholder="Search Here">
+
+                </li>
+                <li>
+                    <i class="bi bi-cart"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-bell"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-person"></i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Checkout Page</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <div class="container">
+
+            <div class="left-payment">
+
+                <div class="product-card">
+                    <img src="../main-page/im1.png" alt="product">
+
+                    <div class="product-details">
+                        <h3>Autograph eau de parfum 100ml for men</h3>
+                        <p class="rating">Autograph ⭐ 4.5</p>
+
+                        <div class="qty">
+                            <button>
+                                - 1 +
+                            </button>
+                        </div>
+
+                        <h2>Rs 899 <span class="old">Rs 2000</span> <span class="off">61% off</span></h2>
+
+                        <p class="delivery">Delivered by August 29, Free delivery 🚚</p>
+                        <p class="return">7 day return policy</p>
+                    </div>
+                </div>
+
+                <!-- PERSONAL DETAILS -->
+                <h2 class="section-title">Personal Details</h2>
+
+                <div class="tabs">
+                    <button>Add address +</button>
+                    <button class="active">🏠 Home</button>
+                    <button>🏢 Office</button>
+                    <button>📍 Other</button>
+                </div>
+
+                <div class="address-box">
+                    <h4>Rohan Jaison</h4>
+                    <p>
+                        Apartment No 104, Emerald Heights Opposite Lulu Mall Edappally,<br>
+                        Kochi Kerala 682024
+                    </p>
+                    <p>+91 9876543210</p>
+                </div>
+
+            </div>
+
+
+            <div class="right-payment">
+
+
+                <div class="card">
+                    <h3>Price Details</h3>
+
+                    <div class="row">
+                        <span>Price (1 item)</span>
+                        <span>Rs 899 <small>Rs 2000</small></span>
+                    </div>
+
+                    <div class="row">
+                        <span>Discount (61%)</span>
+                        <span>Rs 1101</span>
+                    </div>
+
+                    <div class="row">
+                        <span>Delivery Charge</span>
+                        <span class="green">Free Delivery</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="row total">
+                        <span>Total Amount</span>
+                        <span>Rs 899</span>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <h3>Payment Methods</h3>
+
+                    <label class="payment-option">
+                        <input type="radio" name="pay" checked>
+                        <img src="gpay.png" alt="">
+                        <span>Google Pay</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="pay">
+                        <img src="cod.png" alt="">
+                        <span>Cash on delivery (cash/upi)</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="pay">
+                        <img src="upi.png" alt="">
+                        <span>Paytm / Phone Pay / Amazon Pay</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="pay">
+                        <img src="card.png" alt="">
+                        <span>Credit/Debit card</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="pay">
+                        <img src="clarity_bank-line.png" alt="">
+                        <span>Net Banking</span>
+                    </label>
+
+                    <button class="pay-btn">Pay Now</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </body>
+
+    </html>
+
+
+
+</body>
+
+</html>

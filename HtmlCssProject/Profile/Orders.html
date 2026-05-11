@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Profile</title>
+
+    <link rel="stylesheet" href="../main-page/main-page.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        .headings h1 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 48px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: rgba(0, 0, 0, 1);
+
+        }
+
+        .headings p {
+            width: 133;
+            height: 27;
+            opacity: 1;
+            gap: 4px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .headings a {
+            color: black;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .profile {
+            width: 1568;
+            height: 441;
+            opacity: 1;
+            gap: 20px;
+            padding: 40px 60px;
+
+        }
+
+        .tabs {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+            width: 764px;
+            height: 60px;
+        }
+
+        .tabs button {
+            width: 228px;
+            height: 60px;
+            border-radius: 5px;
+            font-family: 'Poppins', sans-serif;
+
+        }
+
+        .deactive {
+            background-color: rgba(255, 255, 255, 1);
+            color: black;
+        }
+
+        .active {
+            background-color: rgba(0, 53, 75, 1);
+            color: white;
+        }
+
+        .det-profile {
+            width: 1450px;
+            height: 228px;
+            gap: 40px;
+        }
+
+        .det1 {
+            display: flex;
+            flex-direction: column;
+            width: 33%;
+            height: 97px;
+        }
+
+        .det1 label {
+            width: 100%;
+            height: 27px;
+            font-size: 18px;
+            font-style: medium;
+            margin-bottom: 8px;
+        }
+
+        .details {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .det1 input {
+            width: 400px;
+            border-radius: 10px;
+            opacity: 1;
+            padding-top: 10px;
+            padding-right: 16px;
+            padding-bottom: 10px;
+            padding-left: 16px;
+            border-width: 2px;
+
+        }
+
+        .btns-act {
+            margin-left: 1293px;
+        }
+
+        .btns-act button {
+            width: 157px;
+            height: 54px;
+            color: rgba(255, 255, 255, 1);
+            background-color: rgba(0, 120, 170, 1);
+            border: none;
+        }
+
+        .orderid,.orderid1 {
+            display: flex;
+            align-items: center;
+            gap: 70px;
+        }
+
+        .orderid button {
+            width: 88px;
+            height: 34px;
+            border-radius: 6px;
+            opacity: 1;
+            gap: 6px;
+            padding-top: 8px;
+            padding-right: 6px;
+            padding-bottom: 8px;
+            padding-left: 6px;
+            background-color: rgba(0, 105, 40, 1);
+
+        }
+
+        .orderid1 button{
+            width: 90px;
+            height: 34px;
+            border-radius: 6px;
+            opacity: 1;
+            gap: 6px;
+            padding-top: 8px;
+            padding-right: 6px;
+            padding-bottom: 8px;
+            padding-left: 6px;
+            background-color: rgba(192, 138, 19, 1);
+        }
+        .order-pdt{
+            display: flex;
+            gap: 150px;
+        }
+
+        .cart-item {
+            display: flex;
+            gap: 20px;
+            width: 736px;
+            padding: 20px;
+            border-radius: 10px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <h1>
+            Fragranzia
+        </h1>
+        <nav>
+            <ul class="abo">
+                <li>
+                    <a href="#">Home </a>
+                </li>
+                <li>
+                    <a href="#">Products</a>
+                </li>
+                <li>
+                    <a href="#">Gifting </a>
+                </li>
+                <li>
+                    <a href="#">About</a>
+                </li>
+                <li class="search">
+                    <i class="bi bi-search a"></i><input type="search" placeholder="Search Here">
+
+                </li>
+                <li>
+                    <i class="bi bi-cart"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-bell"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-person"></i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="profile">
+        <div class="headings">
+            <h1>Profile</h1>
+            <p><a href="#">Home </a> > <a href="#">Profile</a> </p>
+        </div>
+
+        <div class="tabs">
+            <button class="deactive">
+                Profile
+            </button>
+            <button class="deactive">
+                Address
+            </button>
+            <button class="active">
+                My Orders
+            </button>
+        </div>
+
+        <div class="order-pdt">
+            <div class="cart-item">
+
+                <div class="pdt1">
+                    <div class="orderid">
+                        <h4>Order ID: #FRG10234</h4>
+                        <button>Delivered</button>
+                    </div>
+                    <img src="../main-page/im1.png" width="102px" height="102px">
+
+                    <div class="item-details">
+                        <h3>Autograph eau de parfum 100ml for men</h3>
+
+                        <div class="qty-box">
+                            <p>Qty 1</p>
+                        </div>
+
+                        <p class="price">
+                            ₹2,499
+                        </p>
+                    </div>
+                </div>
+
+
+
+            </div>
+            <div class="cart-item">
+
+                <div class="pdt1">
+                    <div class="orderid1">
+                        <h4>Order ID: #FRG10234</h4>
+                        <button>Out of delivery</button>
+                    </div>
+                    <img src="../main-page/im1.png" width="102px" height="102px">
+
+                    <div class="item-details">
+                        <h3>Autograph eau de parfum 100ml for men</h3>
+
+                        <div class="qty-box">
+                            <p>Qty 1</p>
+                        </div>
+
+                        <p class="price">
+                            ₹2,499
+                        </p>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>

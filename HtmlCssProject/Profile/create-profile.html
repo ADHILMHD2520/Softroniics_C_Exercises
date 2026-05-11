@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Profile</title>
+
+    <link rel="stylesheet" href="../main-page/main-page.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        .headings h1 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 48px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: rgba(0, 0, 0, 1);
+
+        }
+
+        .headings p {
+            width: 133;
+            height: 27;
+            opacity: 1;
+            gap: 4px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .headings a {
+            color: black;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .profile {
+            width: 1568;
+            height: 441;
+            opacity: 1;
+            gap: 20px;
+            padding: 40px 60px;
+
+        }
+
+        .tabs {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+            width: 764px;
+            height: 60px;
+        }
+
+        .tabs button {
+            width: 228px;
+            height: 60px;
+            border-radius: 5px;
+            font-family: 'Poppins', sans-serif;
+
+        }
+
+        .deactive {
+            background-color: rgba(255, 255, 255, 1);
+            color: black;
+        }
+
+        .active {
+            background-color: rgba(0, 53, 75, 1);
+            color: white;
+        }
+
+        .det-profile {
+            width: 1450px;
+            height: 228px;
+            gap: 40px;
+        }
+
+        .det1 {
+            display: flex;
+            flex-direction: column;
+            width: 33%;
+            height: 97px;
+        }
+
+        .det1 label {
+            width: 100%;
+            height: 27px;
+            font-size: 18px;
+            font-style: medium;
+            margin-bottom: 8px;
+        }
+
+        .details {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .det1 input {
+            width: 400px;
+            border-radius: 10px;
+            opacity: 1;
+            padding-top: 10px;
+            padding-right: 16px;
+            padding-bottom: 10px;
+            padding-left: 16px;
+            border-width: 2px;
+
+        }
+
+        .btns-act{
+            margin-left: 1293px;
+        }
+        .btns-act button{
+            width: 157px;
+            height: 54px;
+            color: rgba(255, 255, 255, 1);
+            background-color: rgba(0, 120, 170, 1);
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <h1>
+            Fragranzia
+        </h1>
+        <nav>
+            <ul class="abo">
+                <li>
+                    <a href="#">Home </a>
+                </li>
+                <li>
+                    <a href="#">Products</a>
+                </li>
+                <li>
+                    <a href="#">Gifting </a>
+                </li>
+                <li>
+                    <a href="#">About</a>
+                </li>
+                <li class="search">
+                    <i class="bi bi-search a"></i><input type="search" placeholder="Search Here">
+
+                </li>
+                <li>
+                    <i class="bi bi-cart"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-bell"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-person"></i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="profile">
+        <div class="headings">
+            <h1>Profile</h1>
+            <p><a href="#">Home </a> > <a href="#">Profile</a> </p>
+        </div>
+
+        <div class="tabs">
+            <button class="active">
+                Profile
+            </button>
+            <button class="deactive">
+                Address
+            </button>
+            <button class="deactive">
+                My Orders
+            </button>
+        </div>
+
+        <div class="det-profile">
+            <form action="">
+
+                <div class="details">
+                    <div class="det1">
+                        <label for="">Full Name</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="det1">
+                        <label for="">Email</label>
+                        <input type="email">
+                    </div>
+
+                    <div class="det1">
+                        <label for="">Phone Number</label>
+                        <input type="tel">
+                    </div>
+
+                    <div class="det1">
+                        <label for="">Date of Birth</label>
+                        <input type="date">
+                    </div>
+                    <div class="det1">
+                        <label for="">Gender</label>
+                        <input type="text" placeholder="male or female">
+                    </div>
+                    <div class="det1">
+
+                        <label for="">Password</label>
+                        <input type="password">
+
+                    </div>
+                </div>
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="btns-act">
+        <button>Save</button>
+    </div>
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fragranzia</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        .navbar {
+            display: flex;
+            width: 100%;
+            height: 50px;
+            padding-top: 30px;
+            padding-bottom: 30px;
+            justify-content: space-between;
+            background-color: white;
+            box-shadow: 10px 10px lightgray;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            width: 80%;
+            height: 60px;
+        }
+
+        .abo {
+            display: flex;
+            gap: 60px;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .navbar h1 {
+            color: rgb(3, 3, 78);
+        }
+
+        .search {
+            display: flex;
+            width: 309px;
+            height: 60px;
+            position: relative;
+        }
+
+        .search input {
+            width: 200px;
+            height: 20px;
+            padding-right: 20px;
+            padding-left: 20px;
+            border: none;
+            border-radius: 263px;
+        }
+
+        .a {
+            position: absolute;
+            left: 1px;
+        }
+
+        .bi-cart,
+        .bi-bell,
+        .bi-person {
+            font-size: 30px;
+            border: none;
+        }
+
+        .frame1 {
+            align-items: center;
+            text-align: center;
+            background-color: #254B5A;
+            height: 10%;
+            width: 100%;
+            color: white;
+            padding-bottom: 10px;
+            padding-top: 10px;
+            font-family: 'Inter', 'Poppins', 'Montserrat', sans-serif;
+            margin-top: 5px;
+        }
+
+        .frame2 {
+            width: 100%;
+        }
+
+        .fs1 {
+            position: relative;
+            background: url("fr1-back.png") no-repeat center center / cover;
+            padding-bottom: 10px;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            display: flex;
+            color: rgb(151, 0, 0);
+        }
+
+        .fs1::before {
+            position: absolute;
+            content: "";
+            top: 0;
+            bottom: 0;
+            width: 100%;
+            background-color: rgba(44, 39, 68, 0.777);
+        }
+
+        .fs11 {
+            padding: 40px;
+            padding-bottom: 150px;
+        }
+
+        .fs11 h1 {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .fs11 p {
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .shop {
+            padding: 12px 22px;
+            border: none;
+            background: white;
+            color: black;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .fs1 img {
+            width: 220px;
+        }
+
+        .sec {
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            text-align: left;
+            height: 250px;
+            gap: 50px;
+            margin-bottom: 35px;
+        }
+
+        .sec1 {
+            display: flex;
+            width: 30%;
+            gap: 30px;
+            height: 250px;
+            background-color: bisque;
+        }
+
+        .sec1 h2 {
+            font-size: 20px;
+        }
+
+        .sec31 {
+            display: flex;
+        }
+
+        .sec11 {
+            width: auto;
+            padding: 15px;
+        }
+
+        .sec21 {
+            align-items: center;
+            text-align: center;
+        }
+
+        .sec21 img {
+            object-fit: cover;
+            object-position: top;
+            height: 160px;
+        }
+
+        .frame3 {
+            width: 95%;
+            height: auto;
+            align-items: center;
+            justify-content: space-between;
+            text-align: center;
+            display: flex;
+            background-color: azure;
+            margin-left: 40px;
+            margin-right: 40px;
+            border-radius: 5px;
+        }
+
+        .frame431 {
+            height: auto;
+            align-items: center;
+            justify-content: space-between;
+            background-color: azure;
+            text-align: center;
+            margin-left: 40px;
+            margin-right: 40px;
+            border-radius: 5px;
+        }
+
+        .frame431 button {
+            background-color: rgb(4, 4, 66);
+            color: antiquewhite;
+            width: 200px;
+            text-align: center;
+            align-items: center;
+            height: 50px;
+        }
+
+        .frame31,
+        .frame42 {
+            display: flex;
+        }
+
+        .bi-truck,
+        .bi-headset,
+        .bi-check-circle-fill {
+            font-size: 60px;
+        }
+
+        .frame41 {
+            gap: 70%;
+            display: flex;
+            margin: 10px;
+            align-items: center;
+        }
+
+        .frame42 i {
+            font-size: 40px;
+        }
+
+        .frame42 {
+            gap: 20px;
+        }
+
+        .arrow {
+            background-color: azure;
+            box-shadow: 10px 10px 5px gray;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+        }
+
+        .frame43 {
+            display: flex;
+        }
+
+        .frame432 {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: white;
+            border-top-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: 10px 10px 5px gray;
+            position: relative;
+        }
+
+        .new {
+            position: absolute;
+            top: 1px;
+            left: 1px;
+            width: 120px;
+        }
+
+        .frame5 {
+            align-items: center;
+            text-align: center;
+            margin: 100px auto;
+            color: #222;
+            width: 1069px;
+            font-size: 25px;
+            font-weight: 500;
+            line-height: 1.6;
+            max-width: 900px;
+            font-family: 'Inter', 'Poppins', 'Montserrat', sans-serif;
+        }
+
+        .frame6 {
+            height: auto;
+            width: 1500px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .frame61 {
+            position: relative;
+            align-items: center;
+        }
+
+        .top-over {
+            position: absolute;
+            height: 66px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 1;
+            text-align: center;
+            transform: rotate(-90deg);
+            top: 300px;
+            color: rgb(222, 0, 4);
+            left: 15px;
+        }
+
+        .frame71 {
+            display: flex;
+            gap: 1200px;
+            color: black;
+        }
+
+        .frame71 a {
+            text-decoration: underline;
+            color: black;
+        }
+
+        .frame72 {
+            display: flex;
+        }
+
+        .frame73 {
+            text-align: center;
+            margin-left: 10px;
+            font-family: 'Inter', 'Poppins', 'Montserrat', sans-serif;
+        }
+
+        .frame73 img {
+            border-radius: 100px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .frame9 {
+            background: linear-gradient(8.44deg, #D0F7FB 8.73%, #C4F1FA 59.98%, #B3EDF8 93.78%);
+            display: flex;
+            gap: 600px;
+            margin-top: 50px;
+            overflow: hidden;
+        }
+
+        .frame91 {
+            padding: 30px;
+        }
+
+        .frame92 img {
+            transform: rotate(20deg);
+        }
+
+        .ftr {
+            background: rgba(139, 184, 190, 1);
+            width: 91%;
+            display: flex;
+            padding: 20px;
+            justify-content: space-between;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        footer {
+            background: rgba(139, 184, 190, 1);
+            /* width: 91%; */
+            margin-top: 50px;
+            height: 250px;
+            padding: 70px;
+            justify-content: space-between;
+            gap: 50px;
+            flex-wrap: wrap;
+
+        }
+
+        .f1 h1 {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .f2 {
+            display: flex;
+            gap: 60px;
+            /* text-decoration: underline; */
+        }
+
+        .f3 {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .f3 h3 {
+            margin-bottom: 10px;
+        }
+
+        .f4 ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .f4 ul li {
+            margin-bottom: 6px;
+            width: 164px;
+        }
+
+        .f4 ul li a {
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+        }
+
+
+
+        .social-media {
+            margin-top: 60px;
+            font-family: 'Inter', 'Poppins', 'Montserrat', sans-serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .media {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            gap: 10px;
+        }
+
+        .lst ul {
+            display: flex;
+            gap: 15px;
+        }
+
+        .lst ul li a {
+            color: black;
+        }
+
+        .lst {
+            display: flex;
+            gap: 900px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <h1>
+            Fragranzia
+        </h1>
+        <nav>
+            <ul class="abo">
+                <li>
+                    <a href="#">Home </a>
+                </li>
+                <li>
+                    <a href="#">Products</a>
+                </li>
+                <li>
+                    <a href="#">Gifting </a>
+                </li>
+                <li>
+                    <a href="#">About</a>
+                </li>
+                <li class="search">
+                    <i class="bi bi-search a"></i><input type="search" placeholder="Search Here">
+
+                </li>
+                <li>
+                    <i class="bi bi-cart"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-bell"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-person"></i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="frame1">
+        <h3>
+            ENJOY FESTIVE DISCOUNTS! FREE SHIPPING ABOVE 999 !
+        </h3>
+    </div>
+
+    <div class="frame2">
+        <div class="fs1">
+            <div class="fs11">
+                <h1>Discover perfumes that <br>celebrate individuality</h1>
+                <p>Every moment with an unforgettable <br> essence.</p>
+                <button class="shop">Shop Now</button>
+            </div>
+
+            <img src="perba.png" alt="" width="10%" height="10%">
+        </div>
+        <div class="sec">
+            <!-- categories sec1 -->
+            <div class="sec1">
+                <div class="sec11">
+                    <h2>Unlock Exclusive Offers</h2>
+                    <p>Discover special deals tailored just for you!</p>
+                </div>
+                <div class="sec12">
+                    <img src="perfume.jpg" alt="" width="250px" height="250px">
+                </div>
+            </div>
+            <div class="sec1">
+                <div class="sec21">
+                    <h2>Gift a Scents to your loved one. </h2>
+                    <p>Discover special deals tailored just for you!</p>
+                    <img src="gift-perfume.png" alt="" width="250px">
+                </div>
+            </div>
+
+            <div class="sec1">
+                <div class="sec21">
+                    <h2>Luxury Scents Starting at ₹4,000</h2>
+                    <img src="Group 1.png" alt="" width="200px" height="200px">
+                </div>
+                <div class="sec31">
+                    <img src="luxury.png" alt="" width="210px" height="250px">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="frame3">
+        <div class="frame31">
+            <i class="bi bi-truck"></i>
+            <div class="frame32">
+                <h2>Fast & Reliable Delivery</h2>
+                <p>Get your orders delivered on time, every time.</p>
+            </div>
+        </div>
+        <div class="frame31">
+            <i class="bi bi-check-circle-fill"></i>
+            <div class="frame32">
+                <h2>Secure Payment</h2>
+                <p>Shop with confidence using our encrypted payment gateways.</p>
+            </div>
+        </div>
+        <div class="frame31">
+            <i class="bi bi-headset"></i>
+            <div class="frame32">
+                <h2>24/7 Customer Support</h2>
+                <p>We’re here to assist you anytime, anywhere.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="frame4">
+        <div class="frame41">
+            <h1>
+                Featured Collections
+            </h1>
+            <div class="frame42">
+                <div class="arrow">
+
+                    <i class="bi bi-chevron-left"></i>
+                </div>
+                <div class="arrow">
+                    <i class="bi bi-chevron-right"></i>
+                </div>
+            </div>
+        </div>
+        <div class="frame43">
+            <div class="frame431">
+                <div class="frame432">
+                    <img src="im1.png" height="250px" width="250px" alt="">
+                    <img src="New.png" class="new" alt="">
+
+                </div>
+                <h4>autograph eau de parfum 100ml for men
+                    <br><span>RS.650</span>
+                </h4>
+                <br>
+                <button>Add to Cart</button>
+            </div>
+            <div class="frame431">
+                <div class="frame432">
+                    <img src="im2.jpg" height="250px" width="250px" alt="">
+                    <img src="New.png" class="new" alt="">
+                </div>
+                <h4>autograph eau de parfum 100ml for men
+                    <br><span>RS.650</span>
+                </h4>
+                <br>
+                <button>Add to Cart</button>
+            </div>
+            <div class="frame431">
+                <div class="frame432">
+                    <img src="im3.jpg" height="250px" width="250px" alt="">
+                    <img src="New.png" class="new" alt="">
+                </div>
+                <h4>autograph eau de parfum 100ml for men
+                    <br><span>RS.650</span>
+                </h4>
+                <br>
+                <button>Add to Cart</button>
+            </div>
+            <div class="frame431">
+                <div class="frame432">
+                    <img src="im4.jpg" height="250px" width="250px" alt="">
+                    <img src="New.png" class="new" alt="">
+                </div>
+                <h4>autograph eau de parfum 100ml for men
+                    <br><span>RS.650</span>
+                </h4>
+                <br>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="frame5">
+        <h4>"It's an art. A craft. A science. At Fragranzia, we're in <br> the business of creating memories that last
+            forever <br> through our fragrances."</h4>
+    </div>
+
+    <div class="frame6">
+        <div class="frame61">
+            <h4 class="top-over">New Arrivals</h4>
+            <img src="img61.jpg" alt="" width="350px" height="500px">
+        </div>
+        <div class="frame61">
+            <h4 class="top-over">New Arrivals</h4>
+            <img src="img61.jpg" alt="" width="350px" height="500px">
+        </div>
+        <div class="frame61">
+            <h4 class="top-over">New Arrivals</h4>
+            <img src="img61.jpg" alt="" width="350px" height="500px">
+        </div>
+        <div class="frame61">
+            <h4 class="top-over">New Arrivals</h4>
+            <img src="img61.jpg" alt="" width="350px" height="500px">
+        </div>
+    </div>
+
+
+    <div class="frame7">
+        <div class="frame71">
+            <h2>Explore Categories</h2>
+            <h2><a href="#">See All</a></h2>
+        </div>
+
+        <div class="frame72">
+            <div class="frame73">
+                <img src="cat1.jpg" width="200px" height="200px" class="cat-img" alt="">
+                <p>Eau De Parfum</p>
+            </div>
+            <div class="frame73">
+                <img src="cat1.jpg" width="200px" height="200px" class="cat-img" alt="">
+                <p>Eau De Parfum</p>
+            </div>
+            <div class="frame73">
+                <img src="cat1.jpg" width="200px" height="200px" class="cat-img" alt="">
+                <p>Eau De Parfum</p>
+            </div>
+            <div class="frame73">
+                <img src="cat1.jpg" width="200px" height="200px" class="cat-img" alt="">
+                <p>Eau De Parfum</p>
+            </div>
+            <div class="frame73">
+                <img src="cat1.jpg" width="200px" height="200px" class="cat-img" alt="">
+                <p>Eau De Parfum</p>
+            </div>
+            <div class="frame73">
+                <img src="cat1.jpg" width="200px" height="200px" class="cat-img" alt="">
+                <p>Eau De Parfum</p>
+            </div>
+            <div class="frame73">
+                <img src="cat1.jpg" width="200px" height="200px" class="cat-img" alt="">
+                <p>Eau De Parfum</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="frame8">
+        <div class="frame41">
+            <h1>
+                Offers Zone
+            </h1>
+            <div class="frame42">
+                <div class="arrow">
+
+                    <i class="bi bi-chevron-left"></i>
+                </div>
+                <div class="arrow">
+                    <i class="bi bi-chevron-right"></i>
+                </div>
+            </div>
+        </div>
+        <div class="frame43">
+            <div class="frame431">
+                <div class="frame432">
+                    <img src="im1.png" height="250px" width="250px" alt="">
+                    <img src="New.png" class="new" alt="">
+
+                </div>
+                <h4>autograph eau de parfum 100ml for men
+                    <br><span>RS.650</span>
+                </h4>
+                <br>
+                <button>Add to Cart</button>
+            </div>
+            <div class="frame431">
+                <div class="frame432">
+                    <img src="im2.jpg" height="250px" width="250px" alt="">
+                    <img src="New.png" class="new" alt="">
+                </div>
+                <h4>autograph eau de parfum 100ml for men
+                    <br><span>RS.650</span>
+                </h4>
+                <br>
+                <button>Add to Cart</button>
+            </div>
+            <div class="frame431">
+                <div class="frame432">
+                    <img src="im3.jpg" height="250px" width="250px" alt="">
+                    <img src="New.png" class="new" alt="">
+                </div>
+                <h4>autograph eau de parfum 100ml for men
+                    <br><span>RS.650</span>
+                </h4>
+                <br>
+                <button>Add to Cart</button>
+            </div>
+            <div class="frame431">
+                <div class="frame432">
+                    <img src="im4.jpg" height="250px" width="250px" alt="">
+                    <img src="New.png" class="new" alt="">
+                </div>
+                <h4>autograph eau de parfum 100ml for men
+                    <br><span>RS.650</span>
+                </h4>
+                <br>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="frame9">
+        <div class="frame91">
+            <h2>Elegance in Every Bottle</h2>
+            <p>Discover timeless fragrances crafted for every moment</p>
+            <button class="shop">Shop Now</button>
+        </div>
+
+        <div class="frame92">
+            <img src="frame9_img.jpg" width="200px" height="200px" alt="">
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="ftr">
+            <div class="f1">
+                <h1>Fragrenzia</h1>
+            </div>
+            <div class="f2">
+                <div class="f3">
+                    <h3>Pages</h3>
+                    <div class="f4">
+                        <ul>
+                            <li>
+                                <a href="#">Home</a>
+                            </li>
+                            <li>
+                                <a href="#">Products</a>
+                            </li>
+                            <li>
+                                <a href="#">Gifting</a>
+                            </li>
+                            <li>
+                                <a href="#">About</a>
+                            </li>
+                            <li>
+                                <a href="#">Profile</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="f3">
+                    <h3>Quick Links</h3>
+                    <div class="f4">
+                        <ul>
+                            <li>
+                                <a href="#">Privacy policy</a>
+                            </li>
+                            <li>
+                                <a href="#">Terms and conditions</a>
+                            </li>
+                            <li>
+                                <a href="#">FAQs</a>
+                            </li>
+                            <li>
+                                <a href="#">Customer service</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="f3">
+
+                    <div class="f4">
+                        <ul>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="#">ftrafurniture@gmail.com</a>
+                            </li>
+                            <li>
+                                <i class="bi bi-telephone-fill"></i>
+                                <a href="#">+91 9876543210</a>
+                            </li>
+                            <li>
+                                <h3 class="social-media">Social Media</h3>
+                            </li>
+                            <li class="media">
+                                <i class="bi bi-instagram"></i>
+                                <i class="bi bi-facebook"></i>
+                                <i class="fa-brands fa-x-twitter"></i>
+                                <i class="bi bi-youtube"></i>
+                                <i class="bi bi-linkedin"></i>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="lst">
+            <p>Web accessibility | Terms of use | Privacy Statement | Contact Us</p>
+            &copy;2025
+
+        </div>
+    </footer>
+</body>
+
+</html>

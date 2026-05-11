@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Address</title>
+
+
+    <link rel="stylesheet" href="../main-page/main-page.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        .headings h1 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 48px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: rgba(0, 0, 0, 1);
+        }
+
+        .headings p {
+            width: 133;
+            height: 27;
+            opacity: 1;
+            gap: 4px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .headings a {
+            color: black;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .profile {
+            width: 1568;
+            height: 441;
+            opacity: 1;
+            gap: 20px;
+            padding: 40px 60px;
+
+        }
+
+        .tabs {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+            width: 764px;
+            height: 60px;
+        }
+
+        .tabs button {
+            width: 228px;
+            height: 60px;
+            border-radius: 5px;
+            font-family: 'Poppins', sans-serif;
+
+        }
+
+        .deactive {
+            background-color: rgba(255, 255, 255, 1);
+            color: black;
+        }
+
+        .active {
+            background-color: rgba(0, 53, 75, 1);
+            color: white;
+        }
+
+        .btns-act {
+            margin-left: 1293px;
+        }
+
+        .btns-act button {
+            width: 157px;
+            height: 54px;
+            color: rgba(255, 255, 255, 1);
+            background-color: rgba(0, 120, 170, 1);
+            border: none;
+        }
+
+        .add-addr {
+            margin-left: 400px;
+        }
+
+        .all-tabs {
+            display: flex;
+        }
+
+        .all-tabs button {
+            width: 157px;
+            height: 54px;
+            color: rgba(255, 255, 255, 1);
+            background-color: rgba(0, 120, 170, 1);
+            border: 1px 1px solid rgba(0, 53, 75, 1);
+            background-color: rgba(0, 120, 170, 1);
+            border-radius: 5px;
+            color: white;
+        }
+
+        .address {
+            width: 500px;
+            background: #f8f8f8;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            padding: 16px 20px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .address-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .address-head h2 {
+            font-size: 18px;
+            margin: 0;
+        }
+
+        .address-head button {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background-color: #00354b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 6px 12px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .address-head button img {
+            width: 14px;
+            height: 14px;
+        }
+
+        .addr-content h3 {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+
+        .addr-content p {
+            margin: 4px 0;
+            font-size: 14px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .addr-content i {
+            color: #333;
+            font-style: normal;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h1>
+            Fragranzia
+        </h1>
+        <nav>
+            <ul class="abo">
+                <li>
+                    <a href="#">Home </a>
+                </li>
+                <li>
+                    <a href="#">Products</a>
+                </li>
+                <li>
+                    <a href="#">Gifting </a>
+                </li>
+                <li>
+                    <a href="#">About</a>
+                </li>
+                <li class="search">
+                    <i class="bi bi-search a"></i><input type="search" placeholder="Search Here">
+
+                </li>
+                <li>
+                    <i class="bi bi-cart"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-bell"></i>
+                </li>
+                <li>
+
+                    <i class="bi bi-person"></i>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <div class="profile">
+        <div class="headings">
+            <h1>Profile</h1>
+            <p><a href="#">Home </a> > <a href="#">Address</a> </p>
+        </div>
+
+        <div class="all-tabs">
+            <div class="tabs">
+                <button class="deactive">
+                    Profile
+                </button>
+                <button class="active">
+                    Address
+                </button>
+                <button class="deactive">
+                    My Orders
+                </button>
+            </div>
+            <div class="add-addr">
+                <button>
+                    Add Address
+                </button>
+            </div>
+        </div>
+        <div class="address">
+            <div class="address-head">
+                <h2>Address 2</h2>
+                <button><img src="addr.png" alt="">Office</button>
+            </div>
+
+            <div class="addr-content">
+                <h3>Priyesh</h3>
+                <p>Helpstir Technologies 3rd Floor, <br> Lulu Cyber Tower Infopark Phase 2
+                    Kakkanad, <br> Kochi – 682042</p>
+                <p><i class="bi bi-telephone-fill"> +91-9874563210</i></p>
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+</body>
+
+</html>
